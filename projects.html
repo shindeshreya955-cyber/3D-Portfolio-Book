@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Projects</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Boxicons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+/* container */
+.container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+/* header */
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+  animation: fadeDown 1s ease forwards;
+}
+
+.header h1 {
+  font-size: 40px;
+  letter-spacing: 1px;
+}
+
+.header p {
+  margin-top: 10px;
+  color: #94a3b8;
+}
+
+/* grid */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 35px;
+}
+
+/* card */
+.card {
+  background: linear-gradient(145deg, #0f172a, #020617);
+  border-radius: 18px;
+  padding: 28px;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  position: relative;
+  overflow: hidden;
+  animation: fadeUp 0.8s ease forwards;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+
+/* glowing border effect */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(56, 189, 248, 0.4),
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+/* hover */
+.card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 25px 50px rgba(56, 189, 248, 0.25);
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+/* tag */
+.tag {
+  display: inline-block;
+  background: rgba(56, 189, 248, 0.15);
+  color: #38bdf8;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+
+/* title */
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+/* text */
+.card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #cbd5f5;
+  margin-bottom: 22px;
+}
+
+/* links */
+.links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.links a {
+  text-decoration: none;
+  color: #38bdf8;
+  font-weight: bold;
+  position: relative;
+}
+
+/* underline animation */
+.links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #38bdf8;
+  transition: width 0.3s ease;
+}
+
+.links a:hover::after {
+  width: 100%;
+}
+
+/* back button */
+.back {
+  display: inline-block;
+  margin-top: 60px;
+  padding: 14px 28px;
+  border-radius: 14px;
+  border: 1px solid #38bdf8;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.4s ease;
+}
+
+.back:hover {
+  background: #38bdf8;
+  color: #020617;
+  box-shadow: 0 15px 40px rgba(56, 189, 248, 0.5);
+}
+
+/* animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="header">
+      <h1>My Projects</h1>
+      <p>Healthcare, AI, Web Applications & Academic Projects</p>
+    </div>
+
+    <div class="projects">
+
+      <!-- 1 HealthBot Website -->
+      <div class="card">
+        <span class="tag">AI • Healthcare</span>
+        <h3>HealthBot Website</h3>
+        <p>
+          AI-powered health chatbot that helps users check symptoms and get
+          basic healthcare guidance through conversational interaction.
+        </p>
+        <div class="links">
+          <a href="#" target="_blank">Live Preview</a>
+          <a href="https://github.com/shindeshreya955-cyber" target="_blank">Source Code</a>
+        </div>
+      </div>
+
+      <!-- 2 Chatbot Website -->
+      <div class="card">
+        <span class="tag">AI • Chatbot</span>
+        <h3>Chatbot Website</h3>
+        <p>
+          Interactive chatbot website built using JavaScript logic to handle
+          user queries and provide instant responses.
+        </p>
+        <div class="links">
+          <a href="#" target="_blank">Live Preview</a>
+          <a href="https://github.com/shindeshreya955-cyber" target="_blank">Source Code</a>
+        </div>
+      </div>
+
+      <!-- 3 MedTrack Website -->
+      <div class="card">
+        <span class="tag">Healthcare • Web App</span>
+        <h3>MedTrack Website</h3>
+        <p>
+          Medical tracking system to manage patient details, medicine records,
+          and basic health data using a structured web interface.
+        </p>
+        <div class="links">
+          <a href="#" target="_blank">Live Preview</a>
+          <a href="https://github.com/shindeshreya955-cyber" target="_blank">Source Code</a>
+        </div>
+      </div>
+
+      <!-- 4 Pizza Hut Website -->
+      <div class="card">
+        <span class="tag">Frontend • Responsive</span>
+        <h3>Pizza Hut Website</h3>
+        <p>
+          Fully responsive restaurant website with menu display, modern UI,
+          and interactive sections built using HTML, CSS, and JavaScript.
+        </p>
+        <div class="links">
+          <a href="#" target="_blank">Live Preview</a>
+          <a href="https://github.com/shindeshreya955-cyber" target="_blank">Source Code</a>
+        </div>
+      </div>
+
+      <!-- 5 College Portal -->
+      <div class="card">
+        <span class="tag">Academic • Portal</span>
+        <h3>College Portal</h3>
+        <p>
+          Academic portal for students and faculty to manage notices,
+          student information, and basic academic workflows.
+        </p>
+        <div class="links">
+          <a href="#" target="_blank">Live Preview</a>
+          <a href="https://github.com/shindeshreya955-cyber" target="_blank">Source Code</a>
+        </div>
+      </div>
+
+      <!-- 6 College Portal -->
+      <div class="card">
+        <span class="tag">Frontend • Portfolio</span>
+        <h3>3D- Portfolio Book</h3>
+        <p>
+          Interactive 3D portfolio website with page-flip animation and contact
+          form integration.
+        </p>
+        <div class="links">
+          <a href="#" target="_blank">Live Preview</a>
+          <a href="https://github.com/shindeshreya955-cyber" target="_blank">Source Code</a>
+        </div>
+      </div>
+
+    </div>
+
+    <a href="index.html" class="back">
+      <i class="bx bx-arrow-back"></i> Back to Portfolio
+    </a>
+  </div>
+
+  <script>
+    console.log("Recruiter-friendly projects page loaded");
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TECHATHON 1.0 – Hackathon Project</title>
+
+<style>
+*{
+  box-sizing:border-box;
+  font-family:"Poppins", sans-serif;
+}
+
+body{
+  margin:0;
+  background:#f3f6fb;
+  padding:15px;
+}
+
+/* MAIN CARD */
+.techathon{
+  max-width:1200px;
+  margin:auto;
+  background:#fff;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* HEADER */
+.techathon h1{
+  text-align:center;
+  color:#6a0dad;
+  margin-bottom:10px;
+}
+
+.subtitle{
+  text-align:center;
+  color:#555;
+  margin-bottom:25px;
+  font-size:15px;
+}
+
+/* DESCRIPTION */
+.section{
+  margin-bottom:30px;
+}
+
+.section h2{
+  font-size:22px;
+  color:#6a0dad;
+  margin-bottom:10px;
+}
+
+.section p{
+  font-size:15px;
+  color:#333;
+  line-height:1.7;
+  text-align:justify;
+}
+
+/* TEAM */
+.team-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+  gap:15px;
+}
+
+.team-card{
+  background:#faf7ff;
+  border-left:5px solid #6a0dad;
+  padding:15px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.team-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.team-card h3{
+  font-size:16px;
+  margin-bottom:5px;
+  color:#222;
+}
+
+.team-card span{
+  font-size:14px;
+  color:#555;
+}
+
+/* IMAGE GALLERY */
+.gallery-title{
+  font-size:22px;
+  color:#6a0dad;
+  margin-bottom:15px;
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(180px,1fr));
+  gap:15px;
+}
+
+.gallery img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  border-radius:12px;
+  cursor:pointer;
+  transition:0.4s;
+}
+
+.gallery img:hover{
+  transform:scale(1.05);
+}
+
+/* MODAL */
+.modal{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.8);
+  justify-content:center;
+  align-items:center;
+  z-index:1000;
+}
+
+.modal img{
+  max-width:90%;
+  max-height:90%;
+  border-radius:12px;
+}
+
+.modal span{
+  position:absolute;
+  top:20px;
+  right:30px;
+  font-size:34px;
+  color:#fff;
+  cursor:pointer;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  .techathon{
+    padding:20px;
+  }
+  .gallery img{
+    height:140px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="techathon">
+
+  <h1>🚀 TECHATHON 1.0</h1>
+  <div class="subtitle">
+    24-Hour State Level Hackathon | N B Navale Sinhgad College of Engineering, Solapur
+  </div>
+
+  <!-- OVERVIEW -->
+  <div class="section">
+    <h2>Hackathon Overview</h2>
+    <p>
+      Proud to be a part of <b>TECHATHON 1.0</b>, a 24-hour state-level hackathon
+      inspired by <b>Smart India Hackathon (SIH)</b>. Our team of four collaborated,
+      brainstormed, and developed an innovative solution under intense time
+      constraints, enhancing our technical and teamwork skills.
+    </p>
+  </div>
+
+  <!-- PROJECT -->
+  <div class="section">
+    <h2>Project – AI-Driven Public Health Chatbot 🩺🤖</h2>
+    <p>
+      Our project focuses on promoting disease awareness and public health education
+      through an <b>AI-powered multilingual chatbot</b>. The system helps users access
+      reliable health guidance anytime, anywhere, supporting informed health decisions
+      through conversational AI.
+    </p>
+  </div>
+
+  <!-- TEAM -->
+  <div class="section">
+    <h2>Team Members & Roles</h2>
+
+    <div class="team-grid">
+      <div class="team-card">
+        <h3>Shreya Shinde</h3>
+        <span>Frontend Developer</span>
+        <p>Designed and implemented an intuitive, responsive chatbot interface.</p>
+      </div>
+
+      <div class="team-card">
+        <h3>Srushti Sakhare</h3>
+        <span>Backend Developer</span>
+        <p>Developed server logic, APIs, and chatbot response handling.</p>
+      </div>
+
+      <div class="team-card">
+        <h3>Gaytri Keskar</h3>
+        <span>Research Paper Author</span>
+        <p>Documented AI architecture, model performance, and future scope.</p>
+      </div>
+
+      <div class="team-card">
+        <h3>Preeti Gundeti</h3>
+        <span>Project Lead</span>
+        <p>Managed coordination, presentation, and overall project workflow.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALLERY -->
+  <div class="section">
+    <div class="gallery-title">Project Presentation Highlights</div>
+
+    <div class="gallery">
+      <img src="WhatsApp Image 2026-01-10 at 8.04.05 PM.jpeg" onclick="openModal(this.src)">
+      <img src="WhatsApp Image 2026-01-10 at 8.03.31 PM.jpeg" onclick="openModal(this.src)">
+      <img src="WhatsApp Image 2026-01-10 at 8.03.30 PM.jpeg" onclick="openModal(this.src)">
+      <img src="WhatsApp Image 2026-01-10 at 8.03.30 PM (2).jpeg" onclick="openModal(this.src)">
+      <img src="WhatsApp Image 2026-01-10 at 8.03.30 PM (1).jpeg" onclick="openModal(this.src)">
+      <img src="WhatsApp Image 2026-01-10 at 8.03.27 PM.jpeg" onclick="openModal(this.src)">
+      <img src="WhatsApp Image 2026-01-10 at 8.26.34 PM (1).jpeg" onclick="openModal(this.src)">
+      <img src="WhatsApp Image 2026-01-10 at 8.26.34 PM (2).jpeg" onclick="openModal(this.src)">
+      <img src="WhatsApp Image 2026-01-10 at 8.26.34 PM.jpeg" onclick="openModal(this.src)">
+      <img src="WhatsApp Image 2026-01-10 at 8.26.34 PM.jpeg" onclick="openModal(this.src)">
+    </div>
+  </div>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <span onclick="closeModal()">&times;</span>
+  <img id="modalImg">
+</div>
+
+<script>
+function openModal(src){
+  document.getElementById("modal").style.display="flex";
+  document.getElementById("modalImg").src=src;
+}
+function closeModal(){
+  document.getElementById("modal").style.display="none";
+}
+</script>
+
+</body>
+</html>

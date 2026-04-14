@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vertex Technosys Python Internship</title>
+
+<style>
+*{
+  box-sizing:border-box;
+  font-family:"Poppins", sans-serif;
+}
+
+body{
+  margin:0;
+  background:#f4f6f9;
+  padding:15px;
+}
+
+/* MAIN CONTAINER */
+.certificate-section{
+  max-width:1100px;
+  margin:auto;
+  background:#fff;
+  padding:25px;
+  border-radius:14px;
+  box-shadow:0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* TITLE */
+h1{
+  text-align:center;
+  color:#0a66c2;
+  margin-bottom:20px;
+}
+
+/* CERTIFICATE IMAGE */
+.certificate-img{
+  display:flex;
+  justify-content:center;
+  margin-bottom:25px;
+}
+
+.certificate-img img{
+  width:100%;
+  max-width:520px;
+  border-radius:12px;
+  cursor:pointer;
+  transition:0.3s;
+  border:2px solid #ddd;
+}
+
+.certificate-img img:hover{
+  transform:scale(1.02);
+}
+
+/* DESCRIPTION */
+.description{
+  font-size:15px;
+  line-height:1.7;
+  color:#333;
+  margin-bottom:30px;
+  text-align:justify;
+}
+
+/* WEEK GRID */
+.weekly-title{
+  font-size:22px;
+  color:#0a66c2;
+  margin-bottom:15px;
+}
+
+.week-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(230px,1fr));
+  gap:15px;
+}
+
+/* WEEK BOX */
+.week-box{
+  background:#f9fbff;
+  border-left:5px solid #0a66c2;
+  padding:15px;
+  border-radius:10px;
+  opacity:0;
+  transform:translateY(40px);
+  transition:0.6s ease;
+}
+
+.week-box.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+.week-box h3{
+  font-size:16px;
+  margin-bottom:8px;
+  color:#222;
+}
+
+.week-box p{
+  font-size:14px;
+  color:#555;
+  margin:0;
+}
+
+/* MODAL */
+.modal{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.7);
+  justify-content:center;
+  align-items:center;
+  z-index:1000;
+}
+
+.modal img{
+  max-width:90%;
+  max-height:90%;
+  border-radius:10px;
+}
+
+.modal span{
+  position:absolute;
+  top:20px;
+  right:30px;
+  font-size:32px;
+  color:#fff;
+  cursor:pointer;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  h1{
+    font-size:22px;
+  }
+  .weekly-title{
+    font-size:20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="certificate-section">
+
+<h1>Vertex Technosys – Python Internship</h1>
+
+<!-- CERTIFICATE IMAGE -->
+<div class="certificate-img">
+  <img src="WhatsApp Image 2025-11-18 at 9.56.51 PM.jpeg" id="openModal" alt="Python Internship Certificate">
+</div>
+
+<!-- DESCRIPTION -->
+<div class="description">
+The following certificate was awarded upon successful completion of my
+<b>Industrial Implant Training Program in Python</b> at
+<b>Vertex Technosys, Solapur</b>. This 3-month internship
+(July 10, 2025 – October 15, 2025) reflects my dedication, hands-on learning,
+and real-world experience in Python programming, software development,
+and professional practices.
+</div>
+
+<!-- WEEKLY -->
+<div class="weekly-title">Weekly Learning Breakdown</div>
+
+<div class="week-grid">
+
+  <div class="week-box"><h3>Week 1</h3><p>Python basics, setup, variables, data types, conditions, loops.</p></div>
+  <div class="week-box"><h3>Week 2</h3><p>Functions, modular programming, lists, tuples, sets, dictionaries.</p></div>
+  <div class="week-box"><h3>Week 3</h3><p>Strings, file handling, CSV & JSON, evaluations.</p></div>
+  <div class="week-box"><h3>Week 4</h3><p>Exception handling, expense tracker, OOP basics.</p></div>
+  <div class="week-box"><h3>Week 5</h3><p>Encapsulation, abstraction, inheritance, polymorphism.</p></div>
+  <div class="week-box"><h3>Week 6</h3><p>NumPy, Pandas, Matplotlib, API introduction.</p></div>
+  <div class="week-box"><h3>Week 7</h3><p>API projects, debugging, Tkinter GUI basics.</p></div>
+  <div class="week-box"><h3>Week 8</h3><p>GUI projects, automation scripts, advanced visualization.</p></div>
+  <div class="week-box"><h3>Week 9</h3><p>Dashboards, data cleaning automation.</p></div>
+  <div class="week-box"><h3>Week 10</h3><p>Major project development & evaluation.</p></div>
+  <div class="week-box"><h3>Week 11</h3><p>Testing, UI/UX, final integration.</p></div>
+  <div class="week-box"><h3>Week 12</h3><p>Presentation, feedback, internship completion.</p></div>
+
+</div>
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <span id="close">&times;</span>
+  <img src="certificate.png">
+</div>
+
+<script>
+// SCROLL ANIMATION
+const boxes = document.querySelectorAll('.week-box');
+window.addEventListener('scroll',()=>{
+  boxes.forEach(box=>{
+    const top = box.getBoundingClientRect().top;
+    if(top < window.innerHeight - 100){
+      box.classList.add('show');
+    }
+  });
+});
+
+// MODAL
+const modal = document.getElementById("modal");
+document.getElementById("openModal").onclick = ()=> modal.style.display="flex";
+document.getElementById("close").onclick = ()=> modal.style.display="none";
+modal.onclick = ()=> modal.style.display="none";
+</script>
+
+</body>
+</html>

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D- Portfolio Book</title>
+    <!-- BoxIcon -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <!-- style -->
+    <link rel="stylesheet" href="style.css" />
+    
+    <!-- Minimal Star Drift Background -->
+<canvas id="stars"></canvas>
+
+  </head>
+  <body>
+        <div class="wrapper">
+      <div class="cover cover-left"></div>
+      <div class="cover cover-right"></div>
+
+      <div class="book">
+        <!-- profile page -->
+        <div class="book-page page-left">
+          <div class="profile-page">
+            <img src="./WhatsApp Image 2025-11-16 at 9.21.10 PM.jpeg" alt="Shreya Shinde" />
+            <h1>Shreya Shinde</h1>
+            <h3>CSE</h3>
+
+<div class="social-media">
+  <a href="https://github.com/shindeshreya955-cyber"><i class="bx bxl-github"></i></a>
+  <a href="http://linkedin.com/in/shreya-shinde-69b114320"><i class="bx bxl-linkedin-square"></i></a>
+  <a href="mailto:shindeshreya955@gmail.com"><i class="bx bx-envelope"></i></a>
+</div>
+
+
+<p>
+  Motivated Computer Science Engineering student with a strong interest in
+  software development and real-world problem solving. Passionate about
+  learning new technologies, building projects, and contributing to
+  impactful software solutions.
+</p>
+
+<div class="btn-box">
+  <a href="Shreya - Resume.pdf" class="btn">Download CV</a>
+  <a href="#" class="btn contact-me">Contact Me!</a>
+</div>
+          </div>
+        </div>
+
+        <!-- page 1 & 2 -->
+        <div class="book-page page-right turn" id="turn-1">
+          <!-- page 1 (work experience) -->
+          <div class="page-front">
+            <h1 class="title">Internships</h1>
+
+            <div class="workeduc-box">
+              <div class="workeduc-content">
+                <span class="year"
+                  ><i class="bx bxs-calendar"></i>July 2025 – Oct 2025</span
+                >
+                <h3>Python Intern – Vertex Technosys</h3>
+                <p>
+                  Industrial training in Python covering OOP, APIs, file handling,
+                  data visualization, and database connectivity.
+                </p>
+              </div>
+
+              <div class="workeduc-content">
+                <span class="year"><i class="bx bxs-calendar"></i>2024</span>
+                <h3>Campus to Corporate Training – Eminence Skill Development</h3>
+                <p>
+                  Learned corporate culture, professional communication, teamwork,
+                  leadership awareness, and workplace ethics.
+                </p>
+              </div>
+
+              <div class="workeduc-content">
+                <span class="year"
+                  ><i class="bx bxs-calendar"></i>Dec2025 -mar2026</span
+                >
+                <h3>SQL Training / Database Intern</h3>
+                <p>
+                  Gained hands-on experience in SQL including database design, table creation,
+                  CRUD operations, joins, subqueries, constraints, and normalization.
+                 
+                </p>
+              </div>
+            </div>
+            <span class="number-page">1</span>
+
+            <!-- next button -->
+            <span class="nextprev-btn" data-page="turn-1">
+              <i class="bx bx-chevron-right"></i>
+            </span>
+          </div>
+
+          <!-- page 2 (education) -->
+          <div class="page-back">
+            <h1 class="title">Education</h1>
+
+            <div class="workeduc-box">
+              <div class="workeduc-content">
+                <span class="year"
+                  ><i class="bx bxs-calendar"></i>2021</span
+                >
+                <h3>SSC – Late V. M. Mehta High School</h3>
+                <p>
+                  I completed my secondary education at V. M. Mehta School, 
+                  securing an impressive 81.55% in my 10th standard and 
+                  building a strong academic foundation.
+                </p>
+              </div>
+
+              <div class="workeduc-content">
+                <span class="year"
+                  ><i class="bx bxs-calendar"></i>2023</span
+                >
+                <h3>HSC – Chh. Shivaji Maharaj Night College</h3>
+                <p>
+                  I completed my 12th-grade education at Shivaji College, Solapur, 
+                  in the Science stream with PCM. 
+                </p>
+              </div>
+
+              <div class="workeduc-content">
+                <span class="year"
+                  ><i class="bx bxs-calendar"></i>2023 - 2027</span
+                >
+                <h3>B.Tech Computer Science Engineering</h3>
+                <p>
+                  I am currently pursuing a B.Tech in Computer Science and Engineering
+                   and have maintained a current CGPA of 7.55. 
+                </p>
+              </div>
+            </div>
+
+            <span class="number-page">2</span>
+
+            <!-- prev button -->
+            <span class="nextprev-btn back" data-page="turn-1">
+              <i class="bx bx-chevron-left"></i>
+            </span>
+          </div>
+        </div>
+
+
+        <!-- page 3 & 4 -->
+        <div class="book-page page-right turn" id="turn-2">
+          <!-- page 3 (my services) -->
+          <div class="page-front">
+            <h1 class="title">Certifications</h1>
+
+            <div class="services-box">
+              <div class="services-content">
+                <i class="bx bx-code-alt"></i>
+                <h3>Vertex Technosys– Python</h3>
+                <p>
+                  Practical Python training with OOP, file handling, and database integration.
+                </p>
+                <a href="certification-1.html" class="btn">Read More</a>
+              </div>
+
+              <div class="services-content">
+                <i class="bx bxs-paint"></i>
+                <h3>Techathon – Hackathon</h3>
+                <p>
+                  Collaborated in a competitive hackathon innovative solutions.
+                </p>
+                <a href="certification-2.html" class="btn">Read More</a>
+              </div>
+
+              <div class="services-content">
+                <i class="bx bx-bar-chart-alt"></i>
+                <h3>MATPO – Aptitude Idol</h3>
+                <p>
+                  Aptitude certification covering logical, quantitative, and analytical skills.
+                </p>
+                <a href="certification-3.html" class="btn">Read More</a>
+              </div>
+
+              <div class="services-content">
+                <i class="bx bx-search"></i>
+                <h3>ORCHATHON</h3>
+                <p>
+                  Smart Parking solution using IoT and embedded systems at Orchathon 2K25.              
+                </p>
+                <a href="certification-4.html" class="btn">Read More</a>
+              </div>
+            </div>
+
+            <span class="number-page">3</span>
+
+            <!-- next button -->
+            <span class="nextprev-btn" data-page="turn-2">
+              <i class="bx bx-chevron-right"></i>
+            </span>
+
+          </div>
+          <!-- page 4 (my skills) -->
+          <div class="page-back">
+            <h1 class="title">My Skills</h1>
+
+            <div class="skills-box">
+              <div class="skills-content">
+                <h3>Front-End</h3>
+                <div class="content">
+                  <span><i class="bx bxl-html5"></i> HTML</span>
+                  <span><i class="bx bxl-css3"></i>CSS</span>
+                  <span><i class="bx bxl-javascript"></i>JS</span>
+                  <span><i class="bx bxl-react"></i>React Js</span>
+                  <span><i class="bx bxl-bootstrap"></i>BootStrap</span>
+                </div>
+              </div>
+
+              <div class="skills-content">
+                <h3>Back-End</h3>
+                <div class="content">
+                  <span><i class="bx bxl-python"></i>Python</span>
+                  <span><i class="bx bxl-java"></i>Java</span>
+                  <span><i class="bx bxl-nodejs"></i>Node JS</span>
+                  <span><i class="bx bxl-php"></i>PHP</span>
+                </div>
+              </div>
+
+              <div class="skills-content">
+                <h3>UI/UX Design</h3>
+                <div class="content">
+                  <span><i class="bx bxl-figma"></i>Figma</span>
+                  <span><i class="bx bxl-github"></i> GitHub</span>
+                </div>
+              </div>
+            </div>
+
+            <span class="number-page">4</span>
+
+            <!-- next button -->
+            <span class="nextprev-btn back" data-page="turn-2">
+              <i class="bx bx-chevron-left"></i>
+            </span>
+          </div>
+        </div>
+
+            <!-- page 5 & 6 -->
+            <div class="book-page page-right turn" id="turn-3">
+                <!-- page 5 (latest project or many portfolio) -->
+                <div class="page-front">
+                    <h1 class="title">Latest Project</h1>
+
+                    <div class="portfolio-box">
+                        <div class="img-box">
+                            <img src="ChatGPT Image Jan 17, 2026, 07_03_42 PM.png" alt="">
+                        </div>
+
+                        <div class="info-box">
+                            <div class="info-title">
+                                <h3>MED-AI Healthcare Website</h3>
+                                <a href="file:///C:/Users/shind/Downloads/MedicalAI-main%20shindeshreyaa/MedicalAI-main/index.html">Live Preview <i class="bx bx-link-external"></i></a>
+                            </div>
+                            <p>Tech Used:</p>
+                            <p>HTML5, CSS3, JavaScript.AI-based symptom checker, medicine recommendations,online pharmacy, cart system, and symptom assessment tool.
+
+                            </p>
+                          </div>
+                        <div class="btn-box">
+                            <a href="https://github.com/shindeshreya955-cyber" class="btn">Source Code</a>
+                            <a href="projects.html" class="btn">More Projects</a>
+    
+                        </div>
+                    </div>
+
+                    <span class="number-page">5</span>
+
+                    <!-- next button -->
+                    <span class="nextprev-btn" data-page="turn-3">
+                      <i class="bx bx-chevron-right"></i>
+                    </span>
+                </div>
+
+
+                <!-- page 6 (contact me!) -->
+                 <div class="page-back">
+                  <h1 class="title">Contact Me!</h1>
+                  
+                  <div class="contact-box">
+                    <form id="contactForm">
+                      <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      class="field"
+                      placeholder="Full Name"
+                      required
+                      />
+                      
+                      <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      class="field"
+                      placeholder="Email Address"
+                      required
+                      />
+                      
+                      <textarea
+                      id="message"
+                      name="message"
+                      class="field"
+                      placeholder="Your Message"
+                      required
+                      ></textarea>
+                      
+                      <input type="submit" value="Send Message" class="btn" />
+                    </form>
+                  </div>
+                  <span class="number-page">6</span>
+                  <span class="nextprev-btn back" data-page="turn-3">
+                    <i class="bx bx-chevron-left"></i>
+                  </span>
+                  
+                  <a href="#" class="back-profile">
+                    <p>Profile</p>
+                    <i class="bx bxs-user"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+<!-- ✅ EmailJS library FIRST -->
+   <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<!-- ✅ Your JS SECOND -->
+ <script src="script.js"></script>
+
+
+<script src="minimalstardrift-background.js"></script>
+
+</body>
+</html>
+
+        
+
+
+
+
+   
+
+
