@@ -1,0 +1,20 @@
+{
+  "name": "portfolio-book",
+  "version": "1.0.0",
+  "description": "3D Portfolio Book - Shreya Shinde",
+  "type": "module",
+  "scripts": {
+    "db:generate": "drizzle-kit generate",
+    "db:status": "netlify db status"
+  },
+  "dependencies": {
+    "@netlify/database": "^1.0.0",
+    "@netlify/functions": "^3.0.0",
+    "drizzle-orm": "beta"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "drizzle-kit": "beta",
+    "typescript": "^5.0.0"
+  }
+}
