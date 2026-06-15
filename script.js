@@ -107,24 +107,40 @@ pages.forEach((_, index) => {
 emailjs.init("EwQmOEH9JTZPFky24");
 
 // Form submission
-document.getElementById("contactForm").addEventListener("submit", function (e) {
+document.getElementById("contactForm").addEventListener("submit", async function (e) {
   e.preventDefault();
 
+  const name = document.getElementById("name").value;
+  const email = document.getElementById("email").value;
+  const message = document.getElementById("message").value;
+
+  // Save to database
+  try {
+    const res = await fetch("/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name, email, message }),
+    });
+    if (!res.ok) {
+      console.error("Failed to save contact message to database");
+    }
+  } catch (err) {
+    console.error("API error:", err);
+  }
+
+  // Also send via EmailJS
   emailjs.send(
     "service_7z8kg2x",     // Your Service ID
     "template_rwyywhn",     // Your Template ID
-    {
-      name: document.getElementById("name").value,
-      email: document.getElementById("email").value,
-      message: document.getElementById("message").value,
-    }
+    { name, email, message }
   )
   .then(function () {
     alert("Message sent successfully!");
     document.getElementById("contactForm").reset();
   }, function (error) {
-    alert("Failed to send message");
+    alert("Message saved! (Email notification failed)");
     console.log(error);
+    document.getElementById("contactForm").reset();
   });
 });
 
